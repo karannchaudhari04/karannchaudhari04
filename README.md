@@ -1,201 +1,170 @@
- <!-- ==================== ANIMATED HEADER ==================== -->
+<!-- ==================== HEADER ==================== -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=230&section=header&text=KARAN%20CHAUDHARI&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Cloud%20Engineering%20%7C%20AWS%20%7C%20DevOps%20%7C%20Automation&descAlignY=60&descSize=17&animation=fadeIn" width="100%" alt="Karan Chaudhari - Cloud and DevOps"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=230&section=header&text=KARAN%20CHAUDHARI&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Cloud%20%7C%20DevOps%20%7C%20Python%20%7C%20Kubernetes&descAlignY=60&descSize=17&animation=fadeIn" width="100%" alt="Karan Chaudhari - Cloud and DevOps"/>
 
 <a href="https://readme-typing-svg.demolab.com">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=700&lines=Building+and+Automating+Cloud+Infrastructure;Designing+Reliable+AWS+Architectures;Turning+Code+Into+Deployable+Applications;Automating+the+Software+Delivery+Lifecycle" alt="Animated introduction"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=700&lines=IT+Engineering+Student+%40+Pune;Learning+Cloud+by+Building+Real+Things;Docker+%2B+Kubernetes+%2B+AWS+Explorer;Shipping+Full-Stack+Apps+with+Python" alt="Animated introduction"/>
 </a>
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=karannchaudhari04&style=for-the-badge&color=0E75B6&label=PROFILE+VIEWS" alt="Profile views"/>
-<img src="https://img.shields.io/github/followers/karannchaudhari04?style=for-the-badge&color=38BDF8&label=FOLLOWERS" alt="GitHub followers"/>
-<img src="https://img.shields.io/github/stars/karannchaudhari04?style=for-the-badge&color=F59E0B&label=TOTAL+STARS" alt="GitHub stars"/>
+<img src="https://img.shields.io/badge/STATUS-LEARNING%20%26%20BUILDING-38BDF8?style=for-the-badge" alt="Status"/>
+<img src="https://img.shields.io/badge/OPEN%20TO-CLOUD%20%2F%20DEVOPS%20INTERNSHIPS-10B981?style=for-the-badge" alt="Open to internships"/>
+<img src="https://img.shields.io/github/followers/karannchaudhari04?style=for-the-badge&color=F59E0B&label=FOLLOWERS" alt="GitHub followers"/>
 
 </div>
 
 ---
 
-## ⚡ What I Build
+## 👋 About Me
 
-**I turn code into applications and infrastructure into automated systems.**
+```python
+class Karan:
+    role      = "IT Engineering Student"
+    location  = "Pune, Maharashtra, India"
+    focus     = ["Cloud Computing", "DevOps", "Containers", "Backend Development"]
+    building  = "TechPulse AI, a technology updates platform"
+    learning  = ["AWS (EC2, VPC, IAM, S3)", "Docker", "Kubernetes"]
+    mindset   = "Build it. Break it. Fix it. Automate it."
+```
 
-I'm an Information Technology engineering student based in Pune, India, focused on **Cloud Computing, AWS, DevOps, and Software Development**.
-
-My engineering interests include designing cloud infrastructure, deploying applications, automating repetitive workflows, and understanding how reliable systems are built and operated.
-
-I enjoy working across the application lifecycle — from writing code and managing repositories to designing deployment workflows and monitoring applications.
-
-- ☁️ **Cloud Infrastructure:** AWS services, networking, compute, storage, and security.
-- ⚙️ **DevOps & Automation:** CI/CD workflows, build automation, and deployment processes.
-- 🏗️ **Cloud Architecture:** Scalable, highly available, and fault-tolerant system designs.
-- 🐍 **Development:** Python, Django, APIs, and application development.
-- 🔍 **Engineering Mindset:** Build, test, deploy, monitor, and continuously improve.
+I'm an Information Technology engineering student who enjoys turning ideas into working applications and then learning how to run them reliably. I build full-stack projects with **Python**, and I'm growing my **cloud and DevOps** skills with **AWS, Docker, and Kubernetes**.
 
 <div align="center">
 
-**BUILD → AUTOMATE → DEPLOY → MONITOR → IMPROVE**
+**CODE → CONTAINERIZE → DEPLOY → LEARN → REPEAT**
 
 </div>
 
 ---
 
-## ☁️ Cloud & Engineering Stack
+## 🧰 Tech Stack
 
 <div align="center">
 
-### CLOUD COMPUTING & AWS
+### ☁️ CLOUD & CONTAINERS
 
-<img src="https://img.shields.io/badge/AWS-Cloud%20Platform-232F3E?style=for-the-badge&logo=amazonaws&logoColor=FF9900"/>
-<img src="https://img.shields.io/badge/EC2-Compute-FF9900?style=for-the-badge&logo=amazonec2&logoColor=white"/>
-<img src="https://img.shields.io/badge/S3-Storage-569A31?style=for-the-badge&logo=amazons3&logoColor=white"/>
-<img src="https://img.shields.io/badge/VPC-Networking-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white"/>
-<img src="https://img.shields.io/badge/IAM-Security-DD344C?style=for-the-badge&logo=amazonaws&logoColor=white"/>
-<img src="https://img.shields.io/badge/CloudWatch-Monitoring-FF4F8B?style=for-the-badge&logo=amazonaws&logoColor=white"/>
+<img src="https://img.shields.io/badge/AWS%20EC2-Compute-FF9900?style=for-the-badge&logo=amazonec2&logoColor=white"/>
+<img src="https://img.shields.io/badge/AWS%20VPC-Networking-232F3E?style=for-the-badge&logo=amazonaws&logoColor=FF9900"/>
+<img src="https://img.shields.io/badge/AWS%20IAM-Security-DD344C?style=for-the-badge&logo=amazonaws&logoColor=white"/>
+<img src="https://img.shields.io/badge/AWS%20S3-Storage-569A31?style=for-the-badge&logo=amazons3&logoColor=white"/>
+<img src="https://img.shields.io/badge/Kubernetes-Orchestration-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white"/>
 
-### DEVOPS & AUTOMATION
+### ⚙️ DEVOPS & AUTOMATION
 
-<img src="https://skillicons.dev/icons?i=git,github,linux,bash,docker,githubactions,jenkins,terraform&theme=dark" alt="DevOps tools"/>
+<img src="https://skillicons.dev/icons?i=git,github,linux,docker&theme=dark" alt="DevOps tools"/>
 
-### PROGRAMMING & DEVELOPMENT
+### 💻 PROGRAMMING
 
-<img src="https://skillicons.dev/icons?i=python,django,java,mysql,postgres,vscode&theme=dark" alt="Programming technologies"/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/SQL-Databases-4479A1?style=for-the-badge&logo=databricks&logoColor=white"/>
 
 </div>
 
 ---
 
-
-## 🏗️ Cloud Architecture Designs
-
-*Practical architecture patterns covering scalability, availability, security, networking, and automated deployment.*
-
-### 01. Highly Available AWS Three-Tier Architecture
-
-A multi-Availability Zone architecture designed to distribute incoming traffic, isolate application and database layers, and improve application availability.
-
-<p align="center">
-  <img src="./assets/aws-three-tier.svg" width="100%" alt="AWS Highly Available Three-Tier Architecture"/>
-</p>
-
-**Architecture highlights:**
-- Route 53 for DNS routing.
-- CloudFront for content delivery.
-- AWS WAF for application-layer protection.
-- Application Load Balancer for distributing incoming requests.
-- EC2 Auto Scaling across Availability Zones.
-- Private subnets for application instances.
-- RDS Multi-AZ for database availability.
-- NAT Gateways for controlled outbound internet access.
-- CloudWatch for monitoring and observability.
-
-### 02. Automated CI/CD Pipeline on AWS
-
-A deployment workflow that automates the journey from source-code changes to a running application.
-
-<p align="center">
-  <img src="./assets/aws-cicd-pipeline.svg" width="100%" alt="AWS Automated CI/CD Pipeline"/>
-</p>
-
-**Architecture highlights:**
-- GitHub for source-code management.
-- GitHub Actions for pipeline automation.
-- Automated build and test stages.
-- Docker for application containerization.
-- Amazon ECR for container image storage.
-- IAM role with OIDC for secure AWS authentication.
-- ECS with Fargate for container deployment.
-- CloudWatch for application monitoring.
-
-### 03. Event-Driven Serverless Architecture
-
-A serverless design for handling application requests and asynchronous workloads without managing traditional application servers.
-
-<p align="center">
-  <img src="./assets/aws-serverless.svg" width="100%" alt="AWS Event-Driven Serverless Architecture"/>
-</p>
-
-**Architecture highlights:**
-- API Gateway for API request handling.
-- Lambda for serverless application logic.
-- SQS for asynchronous message processing.
-- Worker Lambda for background tasks.
-- DynamoDB for NoSQL data storage.
-- S3 for object storage.
-- CloudWatch for logs and monitoring.
-
----
-
-## 🚀 Engineering Projects
+## 🚀 Featured Project
 
 ### ⚡ TechPulse AI
 
-**Technology Intelligence & News Aggregation Platform**
+**A Technology Updates Platform, all the latest in tech, in one place.**
 
-A technology updates platform designed to bring information from multiple technology sources into one centralized application.
+TechPulse AI brings technology updates from multiple sources together into a single, easy-to-use mobile and web experience.
 
-**Technology stack**
-
-| Component | Technology |
+| | |
 |---|---|
-| Backend | Python, Django |
-| Frontend | Existing project frontend |
-| Focus | Data aggregation, backend development, API integration |
-| Repository | [TechPulse AI](https://github.com/karannchaudhari04/TechPulse-AI) |
+| 🖥️ **Backend** | Python, Django |
+| 📱 **Frontend** | React Native |
+| 🗄️ **Database** | TiDB |
+| ☁️ **Hosting** | Render |
+| 🔗 **Repository** | [TechPulse AI on GitHub](https://github.com/karannchaudhari04/TechPulse-AI) |
 
-**Engineering focus:**
-- Backend development using Python and Django.
-- Integrating external technology data sources.
-- Processing and organizing technology updates.
-- Building application workflows and backend functionality.
+**What I worked on:**
+- Building the backend with Python and Django.
+- Creating the mobile frontend with React Native.
+- Designing the data layer on TiDB, a distributed SQL database.
+- Integrating external technology data sources through APIs.
+- Deploying and hosting the application on Render.
 
 ---
 
-## ⚙️ How I Approach Engineering
+## 🏗️ Cloud Architecture Lab
 
-From source code to production, my focus is on building a repeatable software delivery process.
+> 🧪 **Honest note:** these are architecture designs I'm *learning and planning to build*, not production systems. Each one is a hands-on goal, and I'll link the working implementation here as I complete it.
+
+### 01. Secure Network on AWS (VPC + EC2)
+
+**Goal:** Understand how to isolate public and private resources inside a custom VPC.
 
 ```mermaid
 flowchart LR
-    A["💻 Develop"] --> B["📦 Version Control"]
-    B --> C["⚙️ CI Pipeline"]
-    C --> D["🧪 Test"]
-    D --> E["🐳 Build Image"]
-    E --> F["☁️ Deploy"]
-    F --> G["📊 Monitor"]
-    G --> H["🔄 Improve"]
-    H --> A
+    U["Internet User"] --> IGW["Internet Gateway"]
+    IGW --> PUB["Public Subnet: EC2 Web Server"]
+    PUB --> PRIV["Private Subnet: EC2 App Server"]
+    IAM["IAM Role: Least Privilege"] -.-> PUB
+    IAM -.-> PRIV
 ```
 
-**Engineering priorities:**
-- Reproducible builds and deployments.
-- Secure access and configuration management.
-- Automated testing and delivery.
-- Scalable infrastructure design.
-- Monitoring, troubleshooting, and continuous improvement.
+- Custom VPC with public and private subnets.
+- Route tables and an Internet Gateway for traffic control.
+- Security groups acting as instance-level firewalls.
+- IAM roles attached to EC2 instead of hardcoded credentials.
+
+**Status:** 🟡 Planned
+
+### 02. Secure File Storage with S3 + IAM
+
+**Goal:** Learn object storage and access control the right way.
+
+```mermaid
+flowchart LR
+    APP["EC2 Application"] -->|"IAM Role"| S3["S3 Bucket (private)"]
+    S3 --> OBJ["Uploads / Static Files"]
+```
+
+- Private S3 bucket with public access blocked.
+- IAM policy granting only the permissions the app needs.
+- EC2 accessing S3 through an instance role.
+
+**Status:** 🟡 Planned
+
+### 03. Containerized App on Kubernetes
+
+**Goal:** Package an app with Docker and run it on a Kubernetes cluster.
+
+```mermaid
+flowchart LR
+    DEV["Developer: Git Push"] --> IMG["Docker Image"]
+    IMG --> K8S["Kubernetes Cluster"]
+    K8S --> POD1["Pod 1"]
+    K8S --> POD2["Pod 2"]
+    SVC["Service"] --> POD1
+    SVC --> POD2
+```
+
+- Dockerized application image.
+- Kubernetes Deployment with multiple replicas.
+- Service to expose and load-balance the pods.
+- Practice with scaling and rolling updates.
+
+**Status:** 🟡 Planned
 
 ---
 
-## 📊 GitHub Activity
+## 🎯 Learning Roadmap
 
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=karannchaudhari04&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics"/>
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=karannchaudhari04&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages"/>
-
-<br/><br/>
-
-<img width="75%" src="https://streak-stats.demolab.com?user=karannchaudhari04&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
-
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=karannchaudhari04&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="GitHub contribution activity"/>
-
-</div>
+| Skill | Focus | Progress |
+|---|---|---|
+| Linux & Git | Command line, version control, GitHub workflow | 🟢 Comfortable |
+| Docker | Images, containers, Dockerfiles | 🟡 Learning |
+| AWS Core | EC2, VPC, IAM, S3 | 🟡 Learning |
+| Kubernetes | Pods, Deployments, Services | 🟡 Learning |
+| Python & SQL | Backend logic and databases | 🟢 Building daily |
 
 ---
+
 
 ## 🤝 Let's Connect
 
@@ -212,9 +181,8 @@ flowchart LR
 
 📍 Pune, Maharashtra, India
 
-**Building reliable systems. Automating workflows. Engineering for scale.**
+**Always learning. Always building. Always shipping.**
 
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,50:203A43,100:0F2027&height=120&section=footer" width="100%" alt="Footer"/>
-

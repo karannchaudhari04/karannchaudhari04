@@ -4,9 +4,11 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=230&section=header&text=KARAN%20CHAUDHARI&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Cloud%20%7C%20DevOps%20%7C%20Python%20%7C%20Kubernetes&descAlignY=60&descSize=17&animation=fadeIn" width="100%" alt="Karan Chaudhari - Cloud and DevOps"/>
 
+
 <a href="https://readme-typing-svg.demolab.com">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=700&lines=IT+Engineering+Student+%40+Pune;Learning+Cloud+by+Building+Real+Things;Docker+%2B+Kubernetes+%2B+AWS+Explorer;Shipping+Full-Stack+Apps+with+Python" alt="Animated introduction"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=2800&pause=1000&color=38BDF8&center=true&vCenter=true&width=850&height=50&lines=Building+with+Python+%26+AWS;Exploring+AWS+Cloud+Infrastructure;Python+Automation+%26+Scripting;AWS+%7C+EC2+%7C+S3+%7C+IAM+%7C+VPC;Containerizing+Applications+with+Docker;Exploring+Kubernetes+%26+Cloud+Deployment;Learning+to+Build+Scalable+Cloud+Solutions" alt="Python and Cloud Engineering"/>
 </a>
+
 
 <br/>
 

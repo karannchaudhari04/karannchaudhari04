@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=230&section=header&text=KARAN%20CHAUDHARI&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Cloud%20%7C%20DevOps%20%7C%20Python%20%7C%20Kubernetes&descAlignY=60&descSize=17&animation=fadeIn" width="100%" alt="Karan Chaudhari - Cloud and DevOps"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=230&section=header&text=KARAN%20CHAUDHARI&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Cloud%20%7C%20DevOps%20%7C%20Python&descAlignY=60&descSize=17&animation=fadeIn" width="100%" alt="Karan Chaudhari - Cloud and DevOps"/>
 
 
 <a href="https://readme-typing-svg.demolab.com">
